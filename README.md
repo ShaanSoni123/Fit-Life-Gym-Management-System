@@ -154,6 +154,10 @@ Passionate about building full-stack applications and learning enterprise techno
 💼 LinkedIn: https://www.linkedin.com/in/yash-patel-b8935132b
 📧 Email: yp2032006@gmail.com
 
+🤝 Contributors
+- Yash Patel — original app
+- Shaan Soni — session timeout, login markup, navigation font
+
 🙏 Acknowledgments
 
 Built as a final academic project to demonstrate enterprise Java web development
