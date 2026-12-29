@@ -103,8 +103,6 @@ Yash Patel — Student Software Developer
 
 We built FitLife to explore how a Java web application can connect to an existing IBM i database while giving gym staff a simple way to find member records.
 
-Yash Patel’s links
-
 🌐 GitHub · 💼 LinkedIn · 📧 Email
 🤝 Contributors
 - Shaan Soni — Implemented the 30-minute inactivity timeout, updated the login page markup, and refined the navigation typography.
